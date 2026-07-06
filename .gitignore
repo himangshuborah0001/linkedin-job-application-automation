@@ -1,0 +1,7 @@
+# Ignore local resume files containing personal info
+resume.pdf
+*.pdf
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
